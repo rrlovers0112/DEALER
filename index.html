@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Layout</title>
+<meta charset="UTF-8">
+<meta name="viewport"content="width=device-width,inital-scale=1">
+
+<style>
+* {
+	box-sizing: border-box;
+}
+body {
+	font-size: Arial;
+	margin: 0; 
+}
+
+header {
+	padding: 60px;
+	text-align: center;
+	background: #1a6ebc;
+	color: white;
+}
+
+.navbar {
+	display: flex;
+	background-color: #2233c5;
+}
+
+.navbar a {
+	color: white;
+	padding: 14px 20px;
+	text-decoration: none;
+	text-align: center;
+}
+
+.navbar a:hover {
+	background-color: #ddd;
+	color: black;
+}
+
+.container {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.side {
+	flex: 20%;
+	background-color: #f1f1f1;
+	padding: 20px;
+}
+
+.main {
+	flex: 60%;
+	background-color: white;
+	padding: 20px;
+}
+.right {
+	flex: 20%;
+	background-color: #f9f9f9;
+	padding: 20px;
+}
+
+.fakeimg {
+	background-color: #aaa;
+	width: 100%;
+	padding: 20px;
+}
+
+footer {
+	padding: 20px;
+	text-align: center;
+	background: #ddd;
+}
+
+@media screen and (max-width: 700px) {
+	.container, .navbar {
+	flex-direction: column;
+	}
+}
+</style>
+</head>
+<body>
+<div style="background:
+rgb(14, 217, 224);padding:5px;
+text-align:center;">
+<h4>Ini deskripsi web</h4>
+</div>
+
+<header>
+<h1>SHOWROOM YAMAHA</h1>
+<p>MURAH <b>AMAN </b>TERPERCAYA</p>
+</header>
+
+<div class="navbar">
+<a href="#">Beranda</a>
+<a href="#">Produk</a>
+<a href="#">Sales</a>
+<a href="#">Model</a>
+<a href="#">Hubungi</a>
+</div>
+
+<div class="container">
+
+<!-- SIDEBAR -->
+<div class="side">
+<h2>Tentang</h2>
+<h5>DEALER MOTOR SUMEDANG</h5>
+<img src="tentang.png" alt="header image" style="width: 100%; height: 30%">
+
+<p>merupakan dealer motor ternama di sumedang</p>
+
+<h3>More Text</h3>
+<p>penjelasan tentang produk</p>
+
+<div class="fakeimg" style="height:60px;">Image</div><br>
+<div class="fakeimg" style="height:60px;">Image</div><br>
+<div class="fakeimg" style="height:60px;">Image</div><br>
+</div>
+
+<!-- KONTEN UTAMA -->
+<div class="main">
+
+<h2>YAMAHA NMAX</h2>
+<h5>Sumedang, 26 Mei 2026</h5>
+<img src="nmax.jpg" alt="header image" style="width: 100%; height: 30%">
+<p>Yamaha NMAX adalah skuter matik premium dari keluarga MAXi Yamaha yang diproduksi sejak 2015.
+	 Dikenal dengan bodi bongsor yang elegan dan posisi berkendara nyaman, motor ini dibekali mesin
+	  bertenaga tinggi serta berbagai teknologi modern untuk penggunaan sehari-hari maupun touring.</p>
+
+<br>
+
+<h2>YAMAHA AEROX</h2>
+<h5>Sumedang, 26 Mei 2026</h5>
+<img src="aerox.png" alt="header image" style="width: 100%; height: 30%">
+<p>Yamaha Aerox adalah skuter matik kelas premium (155cc) dengan desain sporty yang agresif.
+ Motor ini memadukan performa tarikan mesin bertenaga khas motor balap dengan kepraktisan sehari-hari,
+  menjadikannya sangat populer di kalangan pengendara yang menyukai gaya maskulin dan gesit.</p>
+
+</div>
+<div class="right">
+	<h2>Promo</h2>
+	<img src="Promo.jpeg" alt="header image" style="width: 100%; height: 30%">
+	<p>Diskon DP motor hingga 30%</p>
+	<h3>Kontak</h3>
+	<p>0895-xxxx-xxxx</p>
+
+	<div class="fakeimg" style="height:100px;">
+		Brosur
+	</div>
+	</div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+	&copy;2026.Nissan GTR. All Right Reserved.
+</footer>
+
+</body>
+</html>
